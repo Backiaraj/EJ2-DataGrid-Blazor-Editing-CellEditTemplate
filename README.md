@@ -23,38 +23,35 @@ The project includes:
 
 ## Prerequisites
 
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
-* [.NET SDK 9.0](https://dotnet.microsoft.com/download/dotnet/9.0) or later
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Getting Started
+## How to run the project
 
-### Clone the repository
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`DataGridEditingSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
-git clone https://github.com/SyncfusionExamples/EJ2-DataGrid-Blazor-Editing-CellEditTemplate.git
 cd EJ2-DataGrid-Blazor-Editing-CellEditTemplate
-```
-
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
-
-```bash
-# Restore dependencies
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
+Open the URL displayed in the terminal after the application starts.
+
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/edit-types#render-custom-cell-editors
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/edit-types#render-custom-cell-editors
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/inline-editing?theme=bootstrap5
+**Online example**: https://blazor.syncfusion.com/demos/datagrid/inline-editing?theme=fluent2

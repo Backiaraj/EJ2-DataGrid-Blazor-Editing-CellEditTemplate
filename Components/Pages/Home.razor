@@ -4,12 +4,12 @@
     <GridEditSettings AllowAdding="true" AllowEditing="true" AllowDeleting="true"></GridEditSettings>
     <GridPageSettings PageSize="5"></GridPageSettings>
     <GridColumns>
-        <GridColumn Field=@nameof(OrderDetails.OrderID) HeaderText="Order ID" TextAlign="@TextAlign.Right" IsPrimaryKey="true" Width="120"></GridColumn>
-        <GridColumn Field=@nameof(OrderDetails.OrderDate) HeaderText=" Order Date" Format="dd-MM-yyyy" EditType="EditType.DatePickerEdit" Type="ColumnType.Date" TextAlign="@TextAlign.Right" Width="130"></GridColumn>
-        <GridColumn Field=@nameof(OrderDetails.Freight) HeaderText="Freight" Format="C2" TextAlign="@TextAlign.Right" Width="120"></GridColumn>
-        <GridColumn Field=@nameof(OrderDetails.ShipCity) HeaderText="City" Width="150">
+        <GridColumn Field=@nameof(OrdersDetails.OrderID) HeaderText="Order ID" TextAlign="@TextAlign.Right" IsPrimaryKey="true" Width="120"></GridColumn>
+        <GridColumn Field=@nameof(OrdersDetails.OrderDate) HeaderText=" Order Date" Format="dd-MM-yyyy" EditType="EditType.DatePickerEdit" Type="ColumnType.Date" TextAlign="@TextAlign.Right" Width="130"></GridColumn>
+        <GridColumn Field=@nameof(OrdersDetails.Freight) HeaderText="Freight" Format="C2" TextAlign="@TextAlign.Right" Width="120"></GridColumn>
+        <GridColumn Field=@nameof(OrdersDetails.ShipCity) HeaderText="City" Width="150">
             <EditTemplate>
-                <SfDropDownList ID="ShipCity" Value="@((context as OrderDetails).ShipCity)" DataSource="@City">
+                <SfDropDownList ID="ShipCity" Value="@((context as OrdersDetails).ShipCity)" DataSource="@City">
                     <DropDownListFieldSettings Text="ShipCity" Value="ShipCity"></DropDownListFieldSettings>
                 </SfDropDownList>
             </EditTemplate>
@@ -19,13 +19,13 @@
 
 @code{
 
-    public List<OrderDetails> GridData { get; set; }
+    public List<OrdersDetails> GridData { get; set; }
 
-    public OrderDetails Model = new OrderDetails();
+    public OrdersDetails Model = new OrdersDetails();
 
     protected override void OnInitialized()
     {
-        GridData = OrderDetails.GetAllRecords();
+        GridData = OrdersDetails.GetAllRecords();
     }
 
     public class Cities
